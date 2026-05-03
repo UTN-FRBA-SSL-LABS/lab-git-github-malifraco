@@ -1,8 +1,8 @@
 #include "operaciones.h"
 
 /* ── sumar — ya implementada, referencia de estilo ───────────────────────── */
-
-int sumar(int a, int b) {
+/* const indica que los parámetros no deben modificarse dentro de la función. */
+int sumar(const int a, const int b) {
     return a + b;
 }
 
